@@ -1,0 +1,11 @@
+langchain
+langchain_ollama
+langchain_deepseek
+langchain-openai
+langchain_community
+langchain-tavily
+langchain_experimental
+langchain_text_splitters
+langchain_chroma
+langchain_huggingface
+notebook
